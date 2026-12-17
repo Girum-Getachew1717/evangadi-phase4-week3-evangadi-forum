@@ -1,0 +1,366 @@
+.page {
+  display: grid;
+  gap: 1.25rem;
+  padding-top: 0.25rem;
+}
+
+.welcomeCard,
+.feedCard {
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.welcomeCard {
+  padding: 1.55rem 1.55rem 1.25rem;
+}
+
+.eyebrow {
+  margin-bottom: 0.25rem;
+  color: var(--primary-dark);
+  font-size: 0.68rem;
+  font-weight: var(--font-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.welcomeCard h2 {
+  font-size: 1.65rem;
+  line-height: 1.15;
+}
+
+.subtitle {
+  margin-top: 0.55rem;
+  color: var(--text-tertiary);
+  font-size: 0.82rem;
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1.45rem;
+  border: 1px solid #edf0f4;
+  border-radius: 0.55rem;
+  background: #fff;
+}
+
+.quickAction {
+  display: flex;
+  min-height: 6.1rem;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 1.15rem;
+  border-right: 1px solid #edf0f4;
+  color: var(--text-primary);
+}
+
+.quickAction:last-child {
+  border-right: 0;
+}
+
+.quickAction:hover {
+  color: var(--text-primary);
+  background: #fcfcfd;
+}
+
+.quickAction__icon {
+  display: grid;
+  width: 2.7rem;
+  height: 2.7rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 0.65rem;
+  color: #ff8a34;
+  background: #fff7f1;
+}
+
+.quickAction > span:last-child {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.quickAction strong {
+  font-size: 0.78rem;
+}
+
+.quickAction small {
+  max-width: 16rem;
+  color: var(--text-tertiary);
+  font-size: 0.69rem;
+  line-height: 1.45;
+}
+
+.feedNote {
+  margin-top: 1.2rem;
+  color: var(--text-tertiary);
+  font-size: 0.7rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+}
+
+.stats article {
+  display: grid;
+  min-height: 4.7rem;
+  align-content: center;
+  gap: 0.25rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #edf0f4;
+  border-radius: 0.55rem;
+  background: #fff;
+}
+
+.stats span {
+  color: var(--text-tertiary);
+  font-size: 0.72rem;
+  font-weight: var(--font-semibold);
+}
+
+.stats strong {
+  font-size: 1.05rem;
+}
+
+.feedCard {
+  overflow: hidden;
+}
+
+.feedHeader {
+  display: flex;
+  min-height: 4.7rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1.25rem;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.feedHeader h3 {
+  font-size: 0.95rem;
+}
+
+.feedHeader p {
+  margin-top: 0.18rem;
+  color: var(--text-tertiary);
+  font-size: 0.72rem;
+}
+
+.sortButton {
+  height: 1.75rem;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: 0.45rem;
+  color: #fff;
+  background: #ef710f;
+  font-size: 0.62rem;
+  font-weight: var(--font-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.questionList {
+  display: grid;
+}
+
+.question {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+  gap: 0.8rem;
+  min-height: 6.5rem;
+  align-items: start;
+  padding: 1.15rem 1.25rem;
+  border-bottom: 1px solid #edf0f4;
+  color: var(--text-primary);
+  background: #fff;
+}
+
+.question:last-child {
+  border-bottom: 0;
+}
+
+.question--yours {
+  border-left: 4px solid #8da0bd;
+  padding-left: calc(1.25rem - 3px);
+}
+
+.question:hover {
+  color: var(--text-primary);
+  background: #fbfcfd;
+}
+
+.avatar {
+  display: grid;
+  width: 2.15rem;
+  height: 2.15rem;
+  place-items: center;
+  border: 1px solid #dfe4ea;
+  border-radius: 50%;
+  color: #7a8796;
+  background: #f8fafc;
+  font-size: 0.68rem;
+  font-weight: var(--font-bold);
+}
+
+.question:first-child .avatar {
+  border-color: #64cccf;
+  color: #3d7180;
+  background: #dff4f4;
+}
+
+.questionBody {
+  min-width: 0;
+}
+
+.questionBody h4 {
+  overflow: hidden;
+  font-size: 0.82rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.questionBody p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 0.22rem;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+  color: var(--text-tertiary);
+  font-size: 0.65rem;
+}
+
+.meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+}
+
+.yoursBadge {
+  height: 1.65rem;
+  padding: 0.42rem 0.62rem 0;
+  border-radius: 0.45rem;
+  color: #d45d18;
+  background: #fff0e5;
+  font-size: 0.58rem;
+  font-weight: var(--font-bold);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.state,
+.error,
+.empty {
+  padding: 2rem;
+  text-align: center;
+}
+
+.state {
+  color: var(--text-tertiary);
+}
+
+.error {
+  color: #991b1b;
+  background: var(--error-light);
+}
+
+.empty h3 {
+  font-size: 1rem;
+}
+
+.empty p {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--text-tertiary);
+  font-size: 0.78rem;
+}
+
+.semanticButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-md);
+  color: var(--text-inverse);
+  background: var(--primary);
+  font-size: 0.78rem;
+  font-weight: var(--font-semibold);
+  transition: background var(--transition-fast);
+}
+
+.semanticButton:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.semanticButton:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.semanticBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 1.75rem;
+  padding: 0 0.7rem;
+  border-radius: 0.45rem;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  font-size: 0.62rem;
+  font-weight: var(--font-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .quickActions {
+    grid-template-columns: 1fr;
+  }
+
+  .quickAction {
+    min-height: 5rem;
+    border-right: 0;
+    border-bottom: 1px solid #edf0f4;
+  }
+
+  .quickAction:last-child {
+    border-bottom: 0;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .welcomeCard {
+    padding: 1.1rem;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .question {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+
+  .yoursBadge {
+    grid-column: 2;
+  }
+}

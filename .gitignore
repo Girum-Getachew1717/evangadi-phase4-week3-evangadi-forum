@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+uploads/
+backend/uploads/
+_frontend_zip_extract/
+_solo_fe_backup/
+_solo_ui_backup_*/
+resources/__MACOSX/
+.DS_Store
+*.log

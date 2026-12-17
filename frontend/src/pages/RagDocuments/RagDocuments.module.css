@@ -1,0 +1,325 @@
+.rag {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl, 1.5rem);
+}
+
+.rag__intro,
+.rag__panel,
+.rag__sidebar {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-lg, 12px);
+  padding: var(--spacing-lg, 1.25rem);
+}
+
+.rag__eyebrow {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--primary, #f97316);
+}
+
+.rag__title {
+  margin: 0.35rem 0 0.5rem;
+  font-size: var(--text-2xl, 1.5rem);
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__text {
+  margin: 0;
+  max-width: 48rem;
+  line-height: 1.55;
+  color: var(--text-secondary, #475569);
+  font-size: var(--text-sm, 0.9rem);
+}
+
+.rag__columns {
+  display: grid;
+  grid-template-columns: minmax(260px, 320px) 1fr;
+  gap: var(--spacing-lg, 1.25rem);
+  align-items: start;
+}
+
+.rag__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.rag__dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1.25rem 1rem;
+  border: 2px dashed var(--border, #cbd5e1);
+  border-radius: var(--radius-md, 8px);
+  text-align: center;
+  cursor: pointer;
+  color: var(--primary-dark, #c2410c);
+}
+
+.rag__dropzone--active {
+  border-color: var(--primary, #f97316);
+  background: var(--primary-light, #ffedd5);
+}
+
+.rag__dropText {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__dropHint {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-tertiary, #94a3b8);
+}
+
+.rag__fileInput {
+  display: none;
+}
+
+.rag__sideTitle {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.rag__item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-md, 8px);
+  background: var(--surface, #fff);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text-secondary, #475569);
+}
+
+.rag__item--active {
+  border-color: var(--primary, #f97316);
+  box-shadow: inset 3px 0 0 var(--primary, #f97316);
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__itemTitle {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.rag__badge {
+  flex-shrink: 0;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.rag__badge--ready {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.rag__badge--failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.rag__badge--pending {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.rag__panel {
+  min-height: 420px;
+}
+
+.rag__panelTitle {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__placeholder {
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary, #64748b);
+  background: var(--surface-muted, #f8fafc);
+  border: 1px dashed var(--border, #cbd5e1);
+  border-radius: var(--radius-md, 8px);
+}
+
+.rag__hintWarn {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: #854d0e;
+}
+
+.rag__hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary, #64748b);
+}
+
+.rag__tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+  margin-bottom: 1rem;
+}
+
+.rag__tab {
+  border: none;
+  background: transparent;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary, #64748b);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+}
+
+.rag__tab--active {
+  color: var(--primary-dark, #c2410c);
+  border-bottom-color: var(--primary, #f97316);
+}
+
+.rag__tabBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.rag__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.rag__textarea,
+.rag__input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-md, 8px);
+  padding: 0.65rem 0.85rem;
+  font: inherit;
+  font-size: 0.9rem;
+  background: var(--surface-muted, #f8fafc);
+}
+
+.rag__textarea {
+  resize: vertical;
+}
+
+.rag__primaryBtn {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: none;
+  border-radius: var(--radius-md, 8px);
+  padding: 0.6rem 1.05rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-inverse, #fff);
+  background: var(--primary, #f97316);
+  cursor: pointer;
+}
+
+.rag__primaryBtn:hover:not(:disabled) {
+  background: var(--primary-hover, #ea580c);
+}
+
+.rag__primaryBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rag__results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.rag__result {
+  padding: 0.8rem 0.95rem;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-md, 8px);
+  background: var(--surface, #fff);
+}
+
+.rag__resultMeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary-dark, #c2410c);
+  margin-bottom: 0.35rem;
+}
+
+.rag__resultText {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  color: var(--text-primary, #0f172a);
+}
+
+.rag__preview {
+  width: 100%;
+  height: 560px;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius-md, 8px);
+}
+
+.rag__error {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #b91c1c;
+}
+
+.rag__success {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #166534;
+}
+
+@media (max-width: 800px) {
+  .rag__columns {
+    grid-template-columns: 1fr;
+  }
+}
